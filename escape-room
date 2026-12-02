@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy - Escape Room: Puzzle Quest</title>
+<style>
+:root{color-scheme:light;--ink:#202633;--muted:#5e6878;--line:#e4e8ef;--accent:#344b70;--paper:#fff;--bg:#f4f6fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{max-width:900px;margin:38px auto;padding:0 18px}
+article{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,5vw,54px);box-shadow:0 12px 38px rgba(25,35,55,.06)}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.2;margin:0 0 8px;color:#172238}
+h2{font-size:22px;line-height:1.35;margin:34px 0 10px;color:#263b5b}
+h3{font-size:17px;margin:20px 0 6px}
+p,li{color:#303948}
+.meta{color:var(--muted);font-size:14px;margin:0 0 24px}
+.notice{padding:14px 16px;background:#f2f5fa;border-left:4px solid var(--accent);border-radius:8px;color:#344052}
+ul{padding-left:24px}
+a{color:#2459a6;overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid var(--line);margin:42px 0}
+.lang{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#64748b;font-weight:700;margin-bottom:8px}
+footer{margin:24px 0 40px;text-align:center;color:#738095;font-size:13px}
+@media(max-width:600px){main{margin:12px auto;padding:0 10px}article{border-radius:12px}}
+</style>
+</head>
+<body>
+<main>
+<article>
+<section id="english">
+<span class="lang">English</span>
+<h1>Privacy Policy</h1>
+<p><strong>Escape Room: Puzzle Quest</strong></p>
+<p class="meta">Last updated: December 2, 2026</p>
+
+<p>This Privacy Policy explains how GREAT TEAM TECHNOLOGY LIMITED (“we,” “us,” or “our”) handles information in connection with the mobile game <strong>Escape Room: Puzzle Quest</strong> (the “Game”). It describes information processed by the Game and by the third-party services integrated into it, including Google AdMob, Firebase / Google Analytics, and Google Play Billing.</p>
+
+<div class="notice"><strong>Important:</strong> The exact information processed can depend on the SDK versions, features, consent choices, and settings enabled in the released build. We will update this Policy if those practices materially change.</div>
+
+<h2>1. Information We Process</h2>
+<h3>Advertising information (Google AdMob)</h3>
+<p>When ads are displayed, the Google Mobile Ads SDK may automatically collect or process information such as:</p>
+<ul>
+<li>IP address, which may be used to estimate general location;</li>
+<li>advertising ID, app set ID, and other device or app identifiers, where available and permitted;</li>
+<li>ad views, clicks, video views, app launches, taps, and other interactions with the Game or ads;</li>
+<li>device, app, and network information, such as device model, operating system, app version, and language; and</li>
+<li>diagnostic and performance information, such as crash information, loading time, and SDK performance.</li>
+</ul>
+<p>Google may use this information to provide, measure, and improve advertising, limit ad frequency, detect invalid activity, prevent fraud, and support analytics. Depending on your location, consent choices, and device settings, ads may be personalized or non-personalized.</p>
+
+<h3>Analytics information (Firebase / Google Analytics)</h3>
+<p>Firebase and Google Analytics may process app-instance or device identifiers, app version, device type, operating system, general usage events, session information, screen or feature interactions, and approximate location derived from IP address. We use analytics information to understand how the Game is used, measure performance, identify problems, and improve gameplay and stability. The specific events collected depend on the analytics configuration in the Game.</p>
+
+<h3>In-app purchase information (Google Play Billing)</h3>
+<p>If you make an in-app purchase, Google Play processes the payment. We may receive purchase-related information needed to validate the transaction and grant the purchased item, such as the product ID, purchase token or transaction reference, purchase status, and relevant transaction details. We do not ask you to enter your full payment card number or payment credentials into the Game. Payment methods and payment credentials are handled by Google Play and its payment partners under their own terms and privacy notices.</p>
+
+<h2>2. How We Use Information</h2>
+<p>We use information processed in connection with the Game for the following purposes:</p>
+<ul>
+<li>to provide and operate the Game and its features;</li>
+<li>to display, measure, and improve advertisements;</li>
+<li>to process and verify in-app purchases and deliver purchased content;</li>
+<li>to understand gameplay and app performance and improve the Game;</li>
+<li>to diagnose errors, maintain security, prevent fraud, and detect invalid activity; and</li>
+<li>to comply with legal obligations and enforce applicable terms.</li>
+</ul>
+
+<h2>3. How Information Is Shared</h2>
+<p>We do not sell personal information for money. Information may be processed or shared with the following service providers when needed to operate the Game:</p>
+<ul>
+<li><strong>Google LLC and its affiliates:</strong> through Google AdMob for advertising, measurement, fraud prevention, and related services;</li>
+<li><strong>Google LLC and its affiliates:</strong> through Firebase and Google Analytics for app analytics and performance measurement; and</li>
+<li><strong>Google Play and its payment partners:</strong> to process purchases, verify transactions, prevent payment fraud, and provide purchased items.</li>
+</ul>
+<p>These providers may process information on servers located in countries other than the country where you live. Their processing is also subject to their own privacy policies and terms. We may also disclose information where required by law, to protect users or our rights, or in connection with a corporate reorganization or transfer of the Game.</p>
+<p>Advertising identifiers and ad interaction data may be shared with advertising service providers for advertising and measurement. Depending on the law applicable to you, this may be treated as sharing for targeted advertising. We do not control the independent processing carried out by third-party providers.</p>
+
+<h2>4. Advertising Choices and Consent</h2>
+<p>Where required by applicable law, we or our advertising partners will request your consent before using information for personalized advertising or other consent-based processing. You can manage advertising personalization and reset or delete your Android advertising ID through your Android device settings, where those controls are available. You may also be able to manage Google advertising preferences through Google's ad settings.</p>
+<p>If a consent message is presented in the Game, you can use that message to review and manage the choices available for your region. Changing a device setting or withdrawing consent may affect the ads or features available to you.</p>
+
+<h2>5. Data Retention</h2>
+<p>We keep information only for as long as reasonably necessary for the purposes described in this Policy, including operating the Game, verifying purchases, resolving disputes, preventing fraud, and meeting legal or accounting requirements. Analytics and advertising information may be retained by Google according to the applicable product settings and Google's retention practices. Purchase and transaction records may be retained for the period required for financial, tax, audit, and fraud-prevention purposes.</p>
+
+<h2>6. Data Security</h2>
+<p>We use reasonable administrative, technical, and organizational measures designed to protect information processed by us. Google states that information collected by its relevant mobile advertising and analytics SDKs is protected in transit using encryption such as TLS. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+
+<h2>7. Your Privacy Rights and Requests</h2>
+<p>Depending on your location, you may have rights to request access to, correction of, deletion of, or restrictions on certain personal information, or to object to or withdraw consent for certain processing. To make a privacy request, contact us at <a href="mailto:ryan.yang.sz@gmail.com">ryan.yang.sz@gmail.com</a>. Please include “Escape Room: Puzzle Quest – Privacy Request” in the subject line and describe your request. We may need to verify your request before responding.</p>
+<p>Some information is processed directly by Google or Google Play. We may not be able to access, change, or delete information held independently by those providers. You can also review Google's privacy controls and contact Google through its own privacy channels.</p>
+
+<h2>8. Children's Privacy</h2>
+<p>The Game is not intended to knowingly collect personal information from children in violation of applicable law. If you are a parent or guardian and believe a child has provided personal information to us, please contact us at the email address below. We will review the request and take appropriate steps as required by applicable law.</p>
+
+<h2>9. Third-Party Privacy Policies</h2>
+<p>The Game uses services provided by Google. Their privacy practices are described in their own policies:</p>
+<ul>
+<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+<li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a></li>
+<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a></li>
+<li><a href="https://support.google.com/googleplay/answer/2850369" target="_blank" rel="noopener">Google Play Terms and information</a></li>
+</ul>
+
+<h2>10. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time to reflect changes to the Game, our services, or applicable laws. We will post the updated version on this page and revise the “Last updated” date above. Your continued use of the Game after an update means you have had the opportunity to review the revised Policy.</p>
+
+<h2>11. Contact Us</h2>
+<p>If you have questions or requests about this Privacy Policy or the Game's privacy practices, contact:</p>
+<p><strong>GREAT TEAM TECHNOLOGY LIMITED</strong><br>
+Game: Escape Room: Puzzle Quest<br>
+Email: <a href="mailto:ryan.yang.sz@gmail.com">ryan.yang.sz@gmail.com</a></p>
+</section>
+
+<hr>
+
+<section id="chinese" lang="zh-CN">
+<span class="lang">简体中文</span>
+<h1>隐私权政策</h1>
+<p><strong>Escape Room: Puzzle Quest（密室逃脱：谜题探索）</strong></p>
+<p class="meta">最后更新日期：2026年12月2日</p>
+
+<p>本隐私权政策说明 GREAT TEAM TECHNOLOGY LIMITED（以下简称“我们”）在您使用手机游戏 <strong>Escape Room: Puzzle Quest</strong>（以下简称“本游戏”）时，如何处理相关信息。本政策涵盖本游戏及其集成的第三方服务，包括 Google AdMob、Firebase / Google Analytics 和 Google Play Billing。</p>
+<div class="notice"><strong>重要提示：</strong>实际处理的信息可能因 SDK 版本、启用的功能、用户同意选项及正式发布版本中的设置而有所不同。如数据处理方式发生重大变化，我们会更新本政策。</div>
+
+<h2>1. 我们处理的信息</h2>
+<h3>广告信息（Google AdMob）</h3>
+<p>当本游戏展示广告时，Google Mobile Ads SDK 可能自动收集或处理以下信息：</p>
+<ul>
+<li>IP 地址（可能用于估算大致地理位置）；</li>
+<li>在可用且获得许可的情况下，Android 广告 ID、App Set ID 及其他设备或应用标识符；</li>
+<li>广告展示、点击、视频观看、游戏启动、点击操作及其他游戏或广告互动信息；</li>
+<li>设备、应用和网络信息，例如设备型号、操作系统、应用版本和语言；</li>
+<li>诊断及性能信息，例如崩溃信息、加载时间和 SDK 运行性能。</li>
+</ul>
+<p>Google 可能使用这些信息提供、衡量和改进广告，控制广告展示频率，检测无效活动、防止欺诈并支持数据分析。根据您所在地区、同意选择和设备设置，您可能会看到个性化广告或非个性化广告。</p>
+
+<h3>数据分析信息（Firebase / Google Analytics）</h3>
+<p>Firebase 和 Google Analytics 可能处理应用实例或设备标识符、应用版本、设备类型、操作系统、一般使用事件、会话信息、页面或功能互动，以及根据 IP 地址推断的大致位置。我们使用这些分析信息了解玩家如何使用本游戏、衡量应用表现、发现问题并改进玩法和稳定性。实际收集的事件取决于本游戏中的 Analytics 配置。</p>
+
+<h3>应用内购买信息（Google Play Billing）</h3>
+<p>当您进行应用内购买时，支付由 Google Play 处理。为了验证交易并发放您购买的游戏内容，我们可能会收到必要的购买信息，例如商品 ID、购买令牌或交易参考编号、购买状态及相关交易详情。本游戏不会要求您在游戏内输入完整的银行卡号或支付凭据。支付方式和支付凭据由 Google Play 及其支付合作方根据各自的条款和隐私政策处理。</p>
+
+<h2>2. 信息的使用目的</h2>
+<p>我们将与本游戏相关的信息用于以下目的：</p>
+<ul>
+<li>提供和运行本游戏及其功能；</li>
+<li>展示、衡量和改进广告；</li>
+<li>处理和验证应用内购买并发放已购买内容；</li>
+<li>了解游戏使用情况和应用性能，持续改进游戏；</li>
+<li>排查错误、维护安全、防止欺诈及检测无效活动；</li>
+<li>遵守法律义务并执行适用条款。</li>
+</ul>
+
+<h2>3. 信息共享</h2>
+<p>我们不会为了获取金钱对价而出售个人信息。为运行本游戏，我们可能在必要范围内与以下服务提供商共享或允许其处理相关信息：</p>
+<ul>
+<li><strong>Google LLC 及其关联公司：</strong>通过 Google AdMob 提供广告、广告衡量、防欺诈及相关服务；</li>
+<li><strong>Google LLC 及其关联公司：</strong>通过 Firebase 和 Google Analytics 提供应用数据分析和性能衡量服务；</li>
+<li><strong>Google Play 及其支付合作方：</strong>处理购买、验证交易、防止支付欺诈并发放已购买内容。</li>
+</ul>
+<p>上述服务提供商可能在您所在国家或地区以外的服务器上处理信息，其处理活动还受各自隐私政策和条款约束。在法律要求、保护用户或我们的合法权益，或发生公司重组及游戏业务转让时，我们也可能依法披露相关信息。</p>
+<p>广告标识符和广告互动信息可能会提供给广告服务商，用于广告展示和效果衡量。根据您所在地的法律，这类处理可能被认定为定向广告相关的信息共享。我们无法控制第三方服务商独立进行的数据处理活动。</p>
+
+<h2>4. 广告选择与用户同意</h2>
+<p>在适用法律要求的情况下，我们或广告合作方会在使用信息进行个性化广告或其他需要同意的处理活动之前征求您的同意。您可以通过 Android 设备设置管理广告个性化选项，并在系统提供相关功能时重置或删除 Android 广告 ID。您也可以通过 Google 广告设置管理相关广告偏好。</p>
+<p>如果本游戏向您展示隐私或广告同意提示，您可以通过该提示查看并管理您所在地区可用的选项。更改设备设置或撤回同意可能影响广告内容或部分功能。</p>
+
+<h2>5. 数据保存期限</h2>
+<p>我们仅在实现本政策所述目的所需的合理期限内保存信息，包括运行游戏、验证购买、解决争议、防止欺诈以及履行法律或会计义务。Google 处理的分析和广告信息可能按照相应产品设置及 Google 的数据保存规则进行保存。购买和交易记录可能根据财务、税务、审计及防欺诈要求保存相应期限。</p>
+
+<h2>6. 数据安全</h2>
+<p>我们采取合理的管理、技术和组织措施，努力保护由我们处理的信息。Google 说明，其相关移动广告和数据分析 SDK 收集的信息在传输过程中会使用 TLS 等加密技术进行保护。但任何传输或存储方式都无法保证绝对安全。</p>
+
+<h2>7. 您的隐私权利及请求</h2>
+<p>根据您所在地区的法律，您可能有权请求访问、更正或删除某些个人信息，限制某些处理活动，反对某些处理活动，或撤回相关同意。如需提出隐私请求，请发送邮件至 <a href="mailto:ryan.yang.sz@gmail.com">ryan.yang.sz@gmail.com</a>，邮件主题请注明“Escape Room: Puzzle Quest – Privacy Request”，并说明您的请求。我们可能需要核实您的身份或请求后再作处理。</p>
+<p>部分信息由 Google 或 Google Play 直接处理。对于第三方独立持有的信息，我们可能无法访问、修改或删除。您也可以通过 Google 自身提供的隐私设置和隐私渠道管理相关信息。</p>
+
+<h2>8. 儿童隐私</h2>
+<p>本游戏不会故意以违反适用法律的方式收集儿童个人信息。如果您是家长或监护人，并认为儿童向我们提供了个人信息，请通过下方邮箱联系我们。我们会根据适用法律审查并采取适当措施。</p>
+
+<h2>9. 第三方隐私政策</h2>
+<p>本游戏使用 Google 提供的服务。相关数据处理规则请参阅：</p>
+<ul>
+<li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a></li>
+<li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 广告技术说明</a></li>
+<li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase 隐私与安全说明</a></li>
+<li><a href="https://support.google.com/googleplay/answer/2850369" target="_blank" rel="noopener">Google Play 条款及相关信息</a></li>
+</ul>
+
+<h2>10. 隐私政策的更新</h2>
+<p>我们可能根据游戏功能、服务或适用法律的变化更新本隐私政策。更新版本将在本页面发布，并同步修改上方的“最后更新日期”。更新后继续使用本游戏，即表示您有机会查看修订后的政策。</p>
+
+<h2>11. 联系我们</h2>
+<p>如果您对本隐私政策或本游戏的信息处理方式有任何疑问或请求，请联系：</p>
+<p><strong>GREAT TEAM TECHNOLOGY LIMITED</strong><br>
+游戏名称：Escape Room: Puzzle Quest<br>
+联系邮箱：<a href="mailto:ryan.yang.sz@gmail.com">ryan.yang.sz@gmail.com</a></p>
+</section>
+</article>
+<footer>© 2026 GREAT TEAM TECHNOLOGY LIMITED · Escape Room: Puzzle Quest</footer>
+</main>
+</body>
+</html>
